@@ -1,0 +1,2 @@
+[2025-05-18 16:29:43,122] 1025 httpx - INFO -HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+[2025-05-18 16:35:16,144] 1025 httpx - INFO -HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
